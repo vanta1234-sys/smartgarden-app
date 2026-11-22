@@ -201,14 +201,12 @@ export function injectArticleSchema(article: ArticleItem) {
         'datePublished': pubDate,
         'dateModified': pubDate,
         'inLanguage': 'el-GR',
-        // A real Person (with a bio page) is a much stronger E-E-A-T/Discover
-        // signal than a generic Organization byline — see /syntaktis (added
-        // 2026-09-07) for the actual bio content this links to.
+        // The byline is the site itself, same as public/article.php's Article schema.
+        // An earlier version named an invented agronomist here; there is no such person.
         'author': {
-          '@type': 'Person',
-          'name': article.author?.name || 'Κώστας Αναστασιάδης',
+          '@type': 'Organization',
+          'name': 'SmartGarden.gr',
           'url': 'https://smartgarden.gr/syntaktis',
-          'jobTitle': article.author?.role?.el || 'Γεωπόνος M.Sc. & Smart Farming Specialist',
         },
         'publisher': {
           '@type': 'Organization',

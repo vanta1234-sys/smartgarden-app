@@ -28,12 +28,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1666955546775-f39d76308be7?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-27",
@@ -92,12 +92,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1787095634322-5a115ca007f5?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-26",
@@ -156,12 +156,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://smartgarden.gr/photos/hero/ortansia-roz.jpg",
     "date": "2026-10-25",
@@ -220,12 +220,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1751158300809-987009170634?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-24",
@@ -284,12 +284,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1621702992993-2c89c2953fa4?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-23",
@@ -348,12 +348,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://smartgarden.gr/photos/hero/gkailardia-kokkini-kitrini.jpg",
     "date": "2026-10-22",
@@ -412,12 +412,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1583269915063-461780cd8e8e?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-21",
@@ -476,12 +476,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1785235693238-ad5a416f151e?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-20",
@@ -540,12 +540,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1652359479758-68b50d02fd80?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-19",
@@ -604,12 +604,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1659281608769-9af567d23294?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-18",
@@ -668,12 +668,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1719871766569-622dabd367e0?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-17",
@@ -732,12 +732,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1738434433305-fae4f75be1a7?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-16",
@@ -796,12 +796,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1758377132914-94102346d8db?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-15",
@@ -860,12 +860,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1729796866311-863a8192df8a?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-14",
@@ -924,12 +924,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1758321761545-98d5739e5886?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-13",
@@ -988,12 +988,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1786073486821-3b8cf993cea7?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-12",
@@ -1052,12 +1052,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1726161646475-1888873f3d89?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-11",
@@ -1116,12 +1116,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1680413557185-2a3da954bbe8?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-10",
@@ -1180,12 +1180,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1777499699424-e26d608008f4?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-09",
@@ -1244,12 +1244,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1635628001185-d4437faea3e1?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-08",
@@ -1308,12 +1308,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1771759539571-a962b49a8d89?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-07",
@@ -1372,12 +1372,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1748432171507-c1d62fe2e859?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-06",
@@ -1436,12 +1436,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1787334278655-cdb4219b2264?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-05",
@@ -1500,12 +1500,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1682901724921-767db03da93c?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-10-01",
@@ -1564,12 +1564,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1780277981730-3871cc3eb127?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-30",
@@ -1628,12 +1628,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1773317184031-6f9622e02d88?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-28",
@@ -1692,12 +1692,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Προχωρημένο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1621928805940-32212f98b339?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-20",
@@ -1756,12 +1756,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1599277100479-3252d492a19a?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-19",
@@ -1820,12 +1820,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1737043851462-be1020f20a9b?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-18",
@@ -1884,12 +1884,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1618483474128-991a146dc60b?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-17",
@@ -1948,12 +1948,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1668888501413-4cbcfe853442?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-16",
@@ -2012,12 +2012,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1676091876329-f8c1166bf368?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-15",
@@ -2076,12 +2076,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1698775942613-3e9fc114b2a1?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-15",
@@ -2140,12 +2140,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1766430497661-bcfb8c90bf1b?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-14",
@@ -2204,12 +2204,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1432457990754-c8b5f21448de?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2268,12 +2268,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1683320553264-e31acd4196e7?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2332,12 +2332,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1621496654772-c66c48290259?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2396,12 +2396,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1645620352297-edef980f7e75?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2460,12 +2460,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1487700160041-babef9c3cb55?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2524,12 +2524,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1759496330246-c2f8d23ae83d?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2588,12 +2588,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1611843467160-25afb8df1074?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2652,12 +2652,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1768051618841-eb5a76eb0a2d?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2716,12 +2716,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1573561368183-fd88bdb4503d?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2780,12 +2780,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1508609449016-35a35cea5173?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2844,12 +2844,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-09",
@@ -2908,12 +2908,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1766430497661-bcfb8c90bf1b?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-07",
@@ -2972,12 +2972,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1432457990754-c8b5f21448de?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-06",
@@ -3036,12 +3036,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1683320553264-e31acd4196e7?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-04",
@@ -3100,12 +3100,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Εύκολο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1621496654772-c66c48290259?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-04",
@@ -3164,12 +3164,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Προχωρημένο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1741326757602-186060c5d5b5?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-02",
@@ -3228,12 +3228,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-01",
@@ -3293,12 +3293,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Προχωρημένο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1632771094865-5760e61c04f9?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-01",
@@ -3357,12 +3357,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Προχωρημένο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1621928805940-32212f98b339?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-09-01",
@@ -3414,12 +3414,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "20 Αυγούστου 2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3477,12 +3477,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
       "en": "Μέτριο"
     },
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος & IoT Specialist",
-        "en": "Agronomist & IoT Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1645620352297-edef980f7e75?w=1200&auto=format&fit=crop&q=80",
     "date": "2026-08-29",
@@ -3534,12 +3534,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "23/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1620055494738-248ba57ed714?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3591,12 +3591,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "22/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1758372120921-29d4569f609a?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3648,12 +3648,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "21/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1687936682320-93480a2a69bf?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3705,12 +3705,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "20/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1584795962384-dce385272216?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3762,12 +3762,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "15/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3819,12 +3819,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "14/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1682629088818-1ec55d0cf45b?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3876,12 +3876,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "13/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1556929361-f0763cc59812?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3933,12 +3933,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "12/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -3992,12 +3992,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "11/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1464965911861-746a04b4bca6?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4051,12 +4051,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "10/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4108,12 +4108,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "9/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1680124744736-859f16257ef0?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4165,12 +4165,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "8/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4222,12 +4222,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "7/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1676043966926-c575c1ef320a?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4281,12 +4281,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "6/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1533460004989-cef01064af7e?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4338,12 +4338,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "5/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1738598665698-7fd7af4b5e0c?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4395,12 +4395,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "4/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1613881553903-4543f5f2cac9?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4452,12 +4452,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "3/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4509,12 +4509,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "2/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4568,12 +4568,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "1/8/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1616075278464-3f3d5f03c6b4?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4625,12 +4625,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "31/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1697165927010-a966c1456ea7?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4682,12 +4682,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "30/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4739,12 +4739,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "29/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1587402943166-9b469af488d9?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4796,12 +4796,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "28/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4853,12 +4853,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "27/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1588516231474-2e1cc85c262e?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4912,12 +4912,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "26/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1542913235-1f46ce06443d?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -4971,12 +4971,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "25/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1594353162824-a8b237f9adae?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5030,12 +5030,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "24/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5087,12 +5087,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "23/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1738598665806-7ecc32c3594c?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5146,12 +5146,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "22/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5205,12 +5205,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "21/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1565011523534-747a8601f10a?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5264,12 +5264,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "20/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1601767770428-265b2c67780c?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5321,12 +5321,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "19/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1671366666921-a2899f18049b?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5378,12 +5378,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "18/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1661760194787-1f4d523f2eec?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5435,12 +5435,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "17/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5492,12 +5492,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "16/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1598860691285-8c308eb41e7c?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5551,12 +5551,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "15/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1692369584496-3216a88f94c1?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5610,12 +5610,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "14/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1585242902894-e8a65ecbe1ef?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5669,12 +5669,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "13/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5726,12 +5726,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "12/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1624668430039-0175a0fbf006?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5785,12 +5785,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "11/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1630179187569-93863f16be42?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5844,12 +5844,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "10/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5901,12 +5901,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "9/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1602769515559-e15133a7e992?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -5958,12 +5958,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "8/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1787963787813-3254234363d6?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -6017,12 +6017,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "7/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1200&auto=format&fit=crop&q=80",
     "summary": {
@@ -6074,12 +6074,12 @@ export const MASTER_50_ARTICLES: ArticleItem[] = [
     },
     "date": "6/7/2026",
     "author": {
-      "name": "Κώστας Αναστασιάδης",
+      "name": "Ομάδα SmartGarden",
       "role": {
-        "el": "Γεωπόνος M.Sc. & Smart Farming Specialist",
-        "en": "Agronomist M.Sc. & Smart Farming Specialist"
+        "el": "Συντακτική ομάδα",
+        "en": "Editorial team"
       },
-      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80"
+      "avatar": "https://smartgarden.gr/icon-192.png"
     },
     "image": "https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?w=1200&auto=format&fit=crop&q=80",
     "summary": {

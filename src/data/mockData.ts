@@ -134,9 +134,9 @@ export const ARTICLES_DATA: Article[] = [
     difficultyLabel: { el: 'Μέτριο', en: 'Medium' },
     date: getRelativeGreekDate(0),
     author: {
-      name: 'Κώστας Αναστασιάδης',
-      role: { el: 'Γεωπόνος & IoT Specialist', en: 'Agronomist & IoT Specialist' },
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80'
+      name: 'Ομάδα SmartGarden',
+      role: { el: 'Συντακτική ομάδα', en: 'Editorial team' },
+      avatar: 'https://smartgarden.gr/icon-192.png'
     },
     image: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=1000&auto=format&fit=crop&q=80',
     summary: {
@@ -439,9 +439,9 @@ export const ARTICLES_DATA: Article[] = [
     difficultyLabel: { el: 'Μεσαίο', en: 'Medium' },
     date: getRelativeGreekDate(3),
     author: {
-      name: 'Κώστας Αναστασιάδης',
-      role: { el: 'Γεωπόνος & IoT Specialist', en: 'Agronomist & IoT Specialist' },
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80'
+      name: 'Ομάδα SmartGarden',
+      role: { el: 'Συντακτική ομάδα', en: 'Editorial team' },
+      avatar: 'https://smartgarden.gr/icon-192.png'
     },
     image: 'https://images.unsplash.com/photo-1582979512210-99b6a53386f9?w=1000&auto=format&fit=crop&q=80',
     summary: {
@@ -504,9 +504,9 @@ export const ARTICLES_DATA: Article[] = [
     difficultyLabel: { el: 'Εύκολο', en: 'Easy' },
     date: getRelativeGreekDate(4),
     author: {
-      name: 'Κώστας Αναστασιάδης',
-      role: { el: 'Γεωπόνος & IoT Specialist', en: 'Agronomist & IoT Specialist' },
-      avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80'
+      name: 'Ομάδα SmartGarden',
+      role: { el: 'Συντακτική ομάδα', en: 'Editorial team' },
+      avatar: 'https://smartgarden.gr/icon-192.png'
     },
     image: 'https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?w=1000&auto=format&fit=crop&q=80',
     summary: {

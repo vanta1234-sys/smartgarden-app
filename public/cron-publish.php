@@ -15008,12 +15008,12 @@ $newArticleObj = array(
         "en" => $selectedTopic['difficultyLabel']
     ),
     "author" => array(
-        "name" => "Κώστας Αναστασιάδης",
+        "name" => "Ομάδα SmartGarden",
         "role" => array(
-            "el" => "Γεωπόνος & IoT Specialist",
-            "en" => "Agronomist & IoT Specialist"
+            "el" => "Συντακτική ομάδα",
+            "en" => "Editorial team"
         ),
-        "avatar" => "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+        "avatar" => "https://smartgarden.gr/icon-192.png"
     ),
     "image" => $selectedTopic['image'],
     "date" => date('Y-m-d'),

@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { sizedImage } from '../utils/imageSize';
 import { pageTitle, metaDescription } from '../utils/seoTitle';
-import { ArrowLeft, GraduationCap, BookOpen, Award } from 'lucide-react';
+import { ArrowLeft, BookOpen, Sparkles, ShieldCheck } from 'lucide-react';
 import { ArticleItem } from '../types';
 
 interface AuthorBioPageProps {
@@ -10,18 +10,23 @@ interface AuthorBioPageProps {
   onBack: () => void;
 }
 
-const AUTHOR_NAME = 'Κώστας Αναστασιάδης';
-const AUTHOR_ROLE = 'Γεωπόνος M.Sc. & Smart Farming Specialist';
-const AUTHOR_BIO = `Ο Κώστας Αναστασιάδης είναι γεωπόνος με μεταπτυχιακό (M.Sc.) στην εφαρμοσμένη βοτανική φυσιολογία και ειδίκευση σε τεχνολογίες ακριβείας γεωργίας (Smart Farming) για αστικές και οικιακές καλλιέργειες. Στο SmartGarden.gr γράφει επιστημονικά τεκμηριωμένους οδηγούς κηπουρικής προσαρμοσμένους στο ελληνικό μεσογειακό κλίμα — από τη χλώρωση σιδήρου σε εσπεριδοειδή μέχρι τον σχεδιασμό αυτόματου ποτίσματος με δεδομένα εξατμισοδιαπνοής (ET₀) σε πραγματικό χρόνο.`;
+// The byline on every article is the site's editorial team, not a person: nobody here
+// claims a degree, a title or years of experience. The page says plainly how the guides
+// are made. Keep it in step with public/static-meta.php (title/description for crawlers).
+// The URL stays /syntaktis because it is indexed, in the sitemap and linked from every article.
+const TEAM_NAME = 'Ομάδα SmartGarden';
+const TEAM_ROLE = 'Συντακτική ομάδα';
+const TEAM_INTRO = `Το SmartGarden.gr είναι ένα ανεξάρτητο ελληνικό site κηπουρικής για μπαλκόνι, γλάστρα και μικρό κήπο. Οι οδηγοί γράφονται για το ελληνικό κλίμα και ξεκινούν από πρακτικές ερωτήσεις: τι φυτεύω τώρα, γιατί κιτρινίζει αυτό το φυτό, πότε το ποτίζω.`;
+const TEAM_HOW = `Τα άρθρα γράφονται με τη βοήθεια εργαλείων τεχνητής νοημοσύνης και ελέγχονται πριν δημοσιευθούν. Δεν υπογράφονται από γεωπόνο και δεν αντικαθιστούν τη συμβουλή ενός ειδικού: για φυτοπροστασία σε μεγάλη έκταση, σοβαρές ασθένειες ή επαγγελματική καλλιέργεια, ζήτα γνώμη από γεωπόνο της περιοχής σου.`;
 
 export const AuthorBioPage: React.FC<AuthorBioPageProps> = ({ articles, onOpenArticle, onBack }) => {
-  const byAuthor = articles.filter((a) => a.author?.name === AUTHOR_NAME);
+  const byTeam = articles.filter((a) => a.author?.name === TEAM_NAME);
 
   useEffect(() => {
-    document.title = pageTitle(`${AUTHOR_NAME} — ${AUTHOR_ROLE} | SmartGarden.gr`);
-    let meta = document.querySelector('meta[name="description"]');
+    document.title = pageTitle(`${TEAM_NAME} — Ποιοι είμαστε και πώς γράφονται οι οδηγοί | SmartGarden.gr`);
+    const meta = document.querySelector('meta[name="description"]');
     if (meta) {
-      meta.setAttribute('content', metaDescription(`Βιογραφικό & άρθρα του ${AUTHOR_NAME}, ${AUTHOR_ROLE} στο SmartGarden.gr.`));
+      meta.setAttribute('content', metaDescription(`Ποιοι είμαστε στο SmartGarden.gr, πώς γράφονται και ελέγχονται οι οδηγοί κηπουρικής και ποια άρθρα έχουμε δημοσιεύσει.`));
     }
   }, []);
 
@@ -38,37 +43,42 @@ export const AuthorBioPage: React.FC<AuthorBioPageProps> = ({ articles, onOpenAr
 
         <div className="bg-slate-950/90 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-5">
           <div className="flex items-center gap-4">
-            <div className="w-16 h-16 rounded-2xl bg-gradient-to-tr from-emerald-500 to-teal-400 flex items-center justify-center text-slate-100 font-black text-2xl shrink-0">
-              {AUTHOR_NAME.split(' ').map((w) => w[0]).join('')}
-            </div>
+            <img
+              src="/icon-192.png"
+              alt="SmartGarden.gr"
+              width={64}
+              height={64}
+              className="w-16 h-16 rounded-2xl shrink-0"
+            />
             <div>
-              <h1 className="text-2xl font-extrabold text-slate-100 tracking-tight">{AUTHOR_NAME}</h1>
-              <p className="text-emerald-400 font-semibold text-sm">{AUTHOR_ROLE}</p>
+              <h1 className="text-2xl font-extrabold text-slate-100 tracking-tight">{TEAM_NAME}</h1>
+              <p className="text-emerald-400 font-semibold text-sm">{TEAM_ROLE}</p>
             </div>
           </div>
 
-          <p className="text-sm text-slate-300 leading-relaxed">{AUTHOR_BIO}</p>
+          <p className="text-sm text-slate-300 leading-relaxed">{TEAM_INTRO}</p>
+          <p className="text-sm text-slate-300 leading-relaxed">{TEAM_HOW}</p>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
             <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 flex items-center gap-2.5">
-              <GraduationCap className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span className="text-xs text-slate-300">Γεωπονία, M.Sc.</span>
+              <Sparkles className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span className="text-xs text-slate-300">Γράφονται με τεχνητή νοημοσύνη</span>
             </div>
             <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 flex items-center gap-2.5">
-              <Award className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span className="text-xs text-slate-300">Smart Farming Specialist</span>
+              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span className="text-xs text-slate-300">Ελέγχονται πριν δημοσιευθούν</span>
             </div>
             <div className="bg-slate-900/80 border border-slate-800 rounded-xl p-3 flex items-center gap-2.5">
               <BookOpen className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span className="text-xs text-slate-300">{byAuthor.length} δημοσιευμένοι οδηγοί</span>
+              <span className="text-xs text-slate-300">{byTeam.length} δημοσιευμένοι οδηγοί</span>
             </div>
           </div>
         </div>
 
         <div className="space-y-4">
-          <h2 className="text-lg font-bold text-slate-100">Άρθρα του {AUTHOR_NAME.split(' ')[0]}</h2>
+          <h2 className="text-lg font-bold text-slate-100">Τελευταίοι οδηγοί</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {byAuthor.slice(0, 20).map((article) => (
+            {byTeam.slice(0, 20).map((article) => (
               <button
                 key={article.id}
                 onClick={() => onOpenArticle(article)}

@@ -530,12 +530,12 @@ export default function App() {
         },
         date: "20 Αυγούστου 2026",
         author: {
-          name: "Κώστας Αναστασιάδης",
+          name: "Ομάδα SmartGarden",
           role: {
-            el: "Γεωπόνος & IoT Specialist",
-            en: "Agronomist & IoT Specialist"
+            el: "Συντακτική ομάδα",
+            en: "Editorial team"
           },
-          avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+          avatar: "https://smartgarden.gr/icon-192.png"
         },
         image: selectedImg,
         summary: {
@@ -618,12 +618,12 @@ export default function App() {
       },
       date: "21 Αυγούστου 2026",
       author: {
-        name: "Κώστας Αναστασιάδης",
+        name: "Ομάδα SmartGarden",
         role: {
-          el: "Γεωπόνος & IoT Specialist",
-          en: "Agronomist & IoT Specialist"
+          el: "Συντακτική ομάδα",
+          en: "Editorial team"
         },
-        avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+        avatar: "https://smartgarden.gr/icon-192.png"
       },
       image: trend.suggestedImage,
       summary: {
@@ -762,12 +762,12 @@ export default function App() {
       },
       date: "20 Αυγούστου 2026",
       author: {
-        name: "Κώστας Αναστασιάδης",
+        name: "Ομάδα SmartGarden",
         role: {
-          el: "Γεωπόνος & IoT Specialist",
-          en: "Agronomist & IoT Specialist"
+          el: "Συντακτική ομάδα",
+          en: "Editorial team"
         },
-        avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=120&auto=format&fit=crop&q=80"
+        avatar: "https://smartgarden.gr/icon-192.png"
       },
       image: "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=1000&auto=format&fit=crop&q=80",
       summary: {
@@ -1439,7 +1439,7 @@ pause
                           loading="lazy"
                           referrerPolicy="no-referrer"
                           onError={(e) => {
-                            (e.currentTarget as HTMLImageElement).src = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80";
+                            (e.currentTarget as HTMLImageElement).src = "https://smartgarden.gr/icon-192.png";
                           }}
                           className="w-5 h-5 rounded-full object-cover"
                         />
@@ -2159,7 +2159,7 @@ pause
                   height={44}
                   referrerPolicy="no-referrer"
                   onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src = "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&auto=format&fit=crop&q=80";
+                    (e.currentTarget as HTMLImageElement).src = "https://smartgarden.gr/icon-192.png";
                   }}
                   className="sg-read-avatar"
                 />
@@ -2971,7 +2971,7 @@ pause
               onClick={(e) => { e.preventDefault(); window.history.pushState(null, '', '/syntaktis'); window.location.reload(); }}
               className="text-slate-400 hover:text-emerald-400 transition-colors py-1.5"
             >
-              Ο Συντάκτης
+              Η Ομάδα
             </a>
 
             <a

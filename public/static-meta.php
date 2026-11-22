@@ -55,8 +55,8 @@ if ($route === 'kategoria' && $slug) {
     $url = 'https://smartgarden.gr/kategoria/' . rawurlencode($slug);
     if ($firstImage) $image = $firstImage;
 } elseif ($route === 'syntaktis') {
-    $title = 'Κώστας Αναστασιάδης — Γεωπόνος M.Sc. & Smart Farming Specialist | SmartGarden.gr';
-    $description = 'Βιογραφικό & άρθρα του Κώστα Αναστασιάδη, Γεωπόνου M.Sc. & Smart Farming Specialist στο SmartGarden.gr.';
+    $title = 'Ομάδα SmartGarden — Ποιοι είμαστε και πώς γράφονται οι οδηγοί | SmartGarden.gr';
+    $description = 'Ποιοι είμαστε στο SmartGarden.gr, πώς γράφονται και ελέγχονται οι οδηγοί κηπουρικής και ποια άρθρα έχουμε δημοσιεύσει.';
     $url = 'https://smartgarden.gr/syntaktis';
 } elseif ($route === 'imerologio-sporas') {
     $title = 'Ημερολόγιο Σποράς & Εργασιών Κήπου — SmartGarden.gr';
