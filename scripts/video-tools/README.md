@@ -10,6 +10,10 @@ Nothing here is wired into the site build.
 1. **Script**: `lemon/make_script_lemon.cjs` (also `garlic/make_script.cjs`, `lavender/make_script_lav.cjs`). Hand-written scenes
    `[photo name, heading, spoken text]`. The builder refuses Latin letters, symbols (`( ) « » % + °`), scenes over 460 characters, the same
    photo twice in a row and Unsplash+ photos. Output `<name>-long.json` goes to `public/video-scripts/` and to `/httpdocs/video-scripts/`.
+   **Ask for the subscription, in the spoken text (rule since 2026-11-27):** one sentence in the introduction scene (after the first answer, not before it) and one in
+   the last scene ("Τι κρατάς από όλα"), for example "Αν σε βοηθάει, γράψου στο κανάλι: κάθε εβδομάδα ανεβαίνει νέος οδηγός για την εποχή". Reason: the 24K and
+   15K-view videos brought 40K views and only 213 subscribers; 1,000 subscribers are the bottleneck, not views. `long/yt_upload.cjs` already adds the written line
+   with the subscribe link to the description.
 2. **Photos**: Unsplash search pages in the browser pane (the `/napi` API now answers with a bot check, do not script it), thumbnails with
    curl, labelled contact sheets (`lemon/sheets.py`), look at every one. `cand_raw.txt` is the id list of each video.
 3. **Dry run**: `video-render.php?action=start&slug=..&mode=long&script=NAME&dry=1&full=1&key=..` (the server must see 53 scenes and distinct photos).

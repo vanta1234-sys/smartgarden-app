@@ -33,6 +33,9 @@ const mmss = (s) => { s = Math.floor(s); return Math.floor(s / 60) + ':' + Strin
 const chapters = cfg.chapters.map(([i, l]) => (i === 0 ? '0:00' : mmss(starts[i])) + ' ' + l);
 const description = cfg.title + ': ο πλήρης οδηγός βήμα-βήμα.\n\n'
   + cfg.intro + '\n\n'
+  // 2026-11-27: 213 subscribers vs 40K long-form views. Viewers arrive from search and nobody asks them to subscribe, and subscribers
+  // (1,000 needed) are the bottleneck for the Partner Program. Same line youtube-update-video.php put on the four big videos.
+  + '🔔 Σε βοήθησε το βίντεο; Γράψου στο κανάλι για να μη χάσεις τον επόμενο οδηγό (νέο βίντεο κηπουρικής σχεδόν κάθε μέρα): https://www.youtube.com/@Smartgarden-h4f?sub_confirmation=1\n\n'
   + 'Περιεχόμενα:\n' + chapters.join('\n') + '\n\n'
   + '📖 Ολόκληρος ο οδηγός, με τους πίνακες και τις μετρήσεις: https://smartgarden.gr/article/' + cfg.articleSlug + '\n'
   + '🌱 Καθημερινοί οδηγοί κηπουρικής: https://smartgarden.gr\n\n'
