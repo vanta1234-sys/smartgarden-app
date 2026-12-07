@@ -1,7 +1,10 @@
 // Builds the PHP for the refill #11 topics (T13.cjs) from the .md articles and appends them at the END of $topicPool in public/cron-publish.php (CRLF file).
 const fs = require('fs'), path = require('path');
 const here = __dirname;
-const T = require('./T13.cjs');
+const T0 = require('./T13.cjs');
+// Only topics not yet in the live cron file (the batch is deployed in two steps).
+const existing = fs.readFileSync('public/cron-publish.php', 'utf8');
+const T = T0.filter((t) => !existing.includes('"' + t.slug + '"'));
 const esc = (s) => String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"').replace(/\$/g, '\\$');
 const q = (s) => '"' + esc(s) + '"';
 let out = '';
