@@ -34,6 +34,7 @@ Nothing here is wired into the site build.
    starts, runs the overlay (restarting only while it says "Κομμάτι", never during the join; a start call that times out is not a failure, the work
    continues on the server), downloads both versions and checks duration, audio md5 and motion under the slides, then transcribes every scene.
    A scene the check flags is not a verdict: re-transcribe it with `gemini-3.6-flash` and read the neighbouring scene for the missing words.
+   For cuts that really sit inside speech (the flags above do not find them reliably) use `ops/cutcheck/` (whole-audio Whisper alignment, drift-aware; moves the hint file and re-renders, see its README; `recheck.cjs` there is the gemini-3.6-flash re-transcription).
 8. **Look at it** (contact sheet, listen) and only then, on the owner's word, `long/yt_upload.cjs <config.json>` (`--dry` prints title, description and chapters;
    private by default). To make it public afterwards use `youtube-set-status.php` (needs the cron key AND the X-YT-Admin secret, see memory), only on the owner's word.
 
