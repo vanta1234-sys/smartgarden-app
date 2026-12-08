@@ -1,0 +1,20 @@
+{
+  "_comment": "Ledger of long YouTube videos. scripts/ops/duties_check.cjs reads it: a new long video is OVERDUE when the newest entry is >= 4 days old (owner's rule: one every 3-4 days). Add an entry the moment a long video goes public. 'inProgress' is set while one is being built, so the next session continues it instead of starting another.",
+  "videos": [
+    { "date": "2026-10-06", "topic": "tap water (private)", "id": "bvBC7WhUmIM" },
+    { "date": "2026-10-22", "topic": "lavender", "id": "nQgv_iHI9Vg" },
+    { "date": "2026-10-27", "topic": "olive harvest", "id": "q9RlsCpqdf0" },
+    { "date": "2026-11-01", "topic": "leaf compost", "id": "RUjI2ogPrAk" },
+    { "date": "2026-11-04", "topic": "roses", "id": "zaEv3uQWYT4" },
+    { "date": "2026-11-09", "topic": "succulents (pachyphytum)", "id": "f03zJ7h0uCQ" },
+    { "date": "2026-12-08", "topic": "apple and pear winter pruning", "id": "cxuVhl3Ydcw" }
+  ],
+  "inProgress": null,
+  "queue": [
+    { "slug": "kladema-elias-pote-pos-ximonas-kypelloeides-rizoblastoi", "why": "olive videos are the channel's biggest hits; Dec-Mar is the pruning window; article live since 2026-11-29" },
+    { "slug": "ntomata-apo-sporo-pote-speireis-fos-pikarisma-metafyteysi", "why": "tomato from seed, sowing season starts Feb" },
+    { "slug": "patates-fyteysi-kipos-sakos-pote-pos-ianouarios-martios", "why": "potatoes, planting Jan-Mar" },
+    { "slug": "lampa-gia-fyta-led-grow-light-pote-poso-ypsos-ores-ximonas", "why": "LED grow lights" },
+    { "slug": "kladema-ampeliou-klimataria-ximonas-pote-pos-posa-matia", "why": "grapevine winter pruning, publishes about 12-12 (check it is live before using)" }
+  ]
+}
