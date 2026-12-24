@@ -1209,7 +1209,7 @@ function sg_publish($job, $dir, $jobId, $chapters = array(), $duration = 0.0, $f
         // the wrong instruction for a twelve-minute video: the whole point of the format is
         // to earn watch hours rather than Shorts views.
         'isShort' => !SG_LONG,
-    ));
+    ), 180, array('X-Internal: ' . sg_internal_secret()));
     $result['youtube'] = array(
         'ok' => !empty($yt['body']['success']),
         'videoId' => isset($yt['body']['videoId']) ? $yt['body']['videoId'] : null,

@@ -1,5 +1,8 @@
 // Uploads the verified garlic episode (slides version) to YouTube. Public, on the owner's word of 2026-10-14.
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process');
+// youtube-publish.php asks for the X-Internal secret; it goes to curl on stdin (-H @-), so it is never on a command line or in a file of this repository.
+const INTERNAL = (fs.readFileSync(path.join(__dirname, '..', '..', '..', '.env.deploy'), 'utf8').match(/^\s*INTERNAL_SECRET\s*=\s*["']?(.*?)["']?\s*$/m) || [])[1];
+if (!INTERNAL) { console.log('INTERNAL_SECRET missing in .env.deploy'); process.exit(1); }
 const root = path.join(__dirname, '..');
 const job = fs.readFileSync(path.join(__dirname, 'job.txt'), 'utf8').trim();
 const done = path.join(__dirname, 'uploaded_garlic_long.json');
@@ -24,6 +27,6 @@ const description = title + ' (Οκτώβριος – Δεκέμβριος): ο 
 const body = { job, key: 'smartgarden_cron_x7K9pQ2026', variant: 'slides', isShort: false, privacyStatus: 'public', title, description, thumbnailFile: 'garlic-skordo.jpg' };
 const bf = path.join(__dirname, 'ytbody_garlic_long.json'); fs.writeFileSync(bf, JSON.stringify(body));
 console.log(description.slice(0, 900));
-const out = execSync('curl -s -m 900 -X POST -H "Content-Type: application/json; charset=utf-8" --data-binary @"' + bf + '" https://smartgarden.gr/youtube-publish.php', { encoding: 'utf8' });
+const out = execSync('curl -s -m 900 -X POST -H @- -H "Content-Type: application/json; charset=utf-8" --data-binary @"' + bf + '" https://smartgarden.gr/youtube-publish.php', { encoding: 'utf8', input: 'X-Internal: ' + INTERNAL + '\n' });
 console.log(out.slice(0, 700));
 try { const j = JSON.parse(out); if (j.success) fs.writeFileSync(done, out); } catch (e) {}

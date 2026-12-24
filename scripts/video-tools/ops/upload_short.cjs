@@ -4,6 +4,9 @@
 // Title and description come from the job's own job.json (script.youtubeTitle / youtubeDescription); a summary line cut off with "…" is ended at its last comma instead.
 // On success it writes uploaded_<job>.json next to the video folder (the marker review_short.cjs uses to know the Short is done) and appends a line to NIGHTLY-LOG.txt.
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process');
+// youtube-publish.php asks for the X-Internal secret; it goes to curl on stdin (-H @-), so it is never on a command line or in a file of this repository.
+const INTERNAL = (fs.readFileSync(path.join(__dirname, '..', '..', '..', '.env.deploy'), 'utf8').match(/^\s*INTERNAL_SECRET\s*=\s*["']?(.*?)["']?\s*$/m) || [])[1];
+if (!INTERNAL) { console.log('INTERNAL_SECRET missing in .env.deploy'); process.exit(1); }
 const SHORTS = 'C:/Users/me/Desktop/smartgarden-videos/shorts';
 const K = 'smartgarden_cron_x7K9pQ2026';
 let [job, privacy] = process.argv.slice(2).filter((a) => !a.startsWith('--'));
@@ -37,7 +40,7 @@ console.log(body.title + '\n\n' + description + '\n\nprivacy:', privacy);
 if (dry) { console.log('(dry run, nothing sent)'); process.exit(0); }
 const bodyFile = path.join(dir, 'ytbody.json');
 fs.writeFileSync(bodyFile, JSON.stringify(body));
-const out = execSync('curl -s -m 290 -X POST -H "Content-Type: application/json; charset=utf-8" --data-binary @"' + bodyFile + '" https://smartgarden.gr/youtube-publish.php', { encoding: 'utf8' });
+const out = execSync('curl -s -m 290 -X POST -H @- -H "Content-Type: application/json; charset=utf-8" --data-binary @"' + bodyFile + '" https://smartgarden.gr/youtube-publish.php', { encoding: 'utf8', input: 'X-Internal: ' + INTERNAL + '\n' });
 console.log(out.slice(0, 500));
 let r = {};
 try { r = JSON.parse(out); } catch (e) { /* printed above */ }

@@ -5,6 +5,9 @@
 // usage (cwd = the run folder):  node yt_upload.cjs <config.json> [public] [--dry]
 // --dry prints the title, description and chapters and stops (nothing is sent).
 const fs = require('fs'), path = require('path'), { execSync } = require('child_process');
+// youtube-publish.php asks for the X-Internal secret; it goes to curl on stdin (-H @-), so it is never on a command line or in a file of this repository.
+const INTERNAL = (fs.readFileSync(path.join(__dirname, '..', '..', '..', '.env.deploy'), 'utf8').match(/^\s*INTERNAL_SECRET\s*=\s*["']?(.*?)["']?\s*$/m) || [])[1];
+if (!INTERNAL) { console.log('INTERNAL_SECRET missing in .env.deploy'); process.exit(1); }
 const cfgFile = process.argv[2];
 if (!cfgFile) { console.log('usage: node yt_upload.cjs <config.json> [public] [--dry]'); process.exit(1); }
 const cfg = JSON.parse(fs.readFileSync(cfgFile, 'utf8'));
@@ -44,6 +47,6 @@ console.log(chapters.join('\n'));
 if (dry) { console.log('\n--- title\n' + cfg.title + '\n--- description\n' + description); process.exit(0); }
 const body = { job, key: K, variant: 'slides', isShort: false, privacyStatus: privacy, title: cfg.title, description, thumbnailFile: cfg.thumbnail };
 const bf = path.join(here, 'ytbody_' + cfg.name + '.json'); fs.writeFileSync(bf, JSON.stringify(body));
-const outp = execSync('curl -s -m 900 -X POST -H "Content-Type: application/json; charset=utf-8" --data-binary @"' + bf + '" https://smartgarden.gr/youtube-publish.php', { encoding: 'utf8' });
+const outp = execSync('curl -s -m 900 -X POST -H @- -H "Content-Type: application/json; charset=utf-8" --data-binary @"' + bf + '" https://smartgarden.gr/youtube-publish.php', { encoding: 'utf8', input: 'X-Internal: ' + INTERNAL + '\n' });
 console.log(outp.slice(0, 700));
 try { const j = JSON.parse(outp); if (j.success) fs.writeFileSync(done, outp); } catch (e) {}

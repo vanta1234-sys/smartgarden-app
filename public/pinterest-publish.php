@@ -13,6 +13,14 @@ function fail($code, $payload) {
     exit;
 }
 
+// Only the pipeline's own calls (video-worker.php, or the owner's tools reading INTERNAL_SECRET from .env.deploy) may publish under the owner's name:
+// the secret is in internal_secret.txt above the web root, never in the repository (its cron key is public).
+$internalSecretFile = dirname(__DIR__) . '/internal_secret.txt';
+$internalSecret = is_file($internalSecretFile) ? trim((string) @file_get_contents($internalSecretFile)) : '';
+if ($internalSecret === '' || !isset($_SERVER['HTTP_X_INTERNAL']) || !hash_equals($internalSecret, (string) $_SERVER['HTTP_X_INTERNAL'])) {
+    fail(403, ['success' => false, 'error' => 'Forbidden']);
+}
+
 // Pinterest keeps Trial-access apps out of production pin creation entirely (API error
 // code 29) and points them at the sandbox instead, so ?sandbox=1 targets that separate
 // environment with its own token and its own data — same split the TikTok integration uses.
