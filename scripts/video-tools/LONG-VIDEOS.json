@@ -60,5 +60,11 @@
       "slug": "kladema-ampeliou-klimataria-ximonas-pote-pos-posa-matia",
       "why": "grapevine winter pruning, publishes about 12-12 (check it is live before using)"
     }
-  ]
+  ],
+  "inProgress": {
+    "topic": "grapevine winter pruning",
+    "slug": "kladema-ampeliou-klimataria-ximonas-pote-pos-posa-matia-20261212",
+    "started": "2026-12-24",
+    "dir": "scripts/video-tools/ampeli"
+  }
 }
