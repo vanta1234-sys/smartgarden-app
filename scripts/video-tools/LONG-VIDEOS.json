@@ -45,6 +45,11 @@
       "date": "2026-12-21",
       "topic": "tomato from seed",
       "id": "bvM6ddQ_j4o"
+    },
+    {
+      "date": "2026-12-25",
+      "topic": "grapevine winter pruning",
+      "id": "KgY8EDun38g"
     }
   ],
   "queue": [
@@ -55,16 +60,6 @@
     {
       "slug": "lampa-gia-fyta-led-grow-light-pote-poso-ypsos-ores-ximonas",
       "why": "LED grow lights"
-    },
-    {
-      "slug": "kladema-ampeliou-klimataria-ximonas-pote-pos-posa-matia",
-      "why": "grapevine winter pruning, publishes about 12-12 (check it is live before using)"
     }
-  ],
-  "inProgress": {
-    "topic": "grapevine winter pruning",
-    "slug": "kladema-ampeliou-klimataria-ximonas-pote-pos-posa-matia-20261212",
-    "started": "2026-12-24",
-    "dir": "scripts/video-tools/ampeli"
-  }
+  ]
 }
