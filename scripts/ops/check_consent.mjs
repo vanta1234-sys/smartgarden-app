@@ -41,8 +41,11 @@ async function run(name, width, height, mobile) {
 
     await open('/#cookies');
     ok(await shown(), '/#cookies reopens the message');
-    await click('Αποδοχή'); await sleep(5000);
-    ok(lib.length === 1 && hits.length > 0, `accept: Analytics loads and sends (${hits.length} hits)`);
+    await click('Αποδοχή');
+    const t0 = Date.now();
+    while (!hits.length && Date.now() - t0 < 20000) await sleep(250); // Analytics batches its first hit; on a busy machine it can take well over 5 s
+    const took = ((Date.now() - t0) / 1000).toFixed(1);
+    ok(lib.length === 1 && hits.length > 0, `accept: Analytics loads and sends (${hits.length} hits, after ${took} s)`);
     const q = hits.length ? new URL(hits[0]).searchParams : new URLSearchParams();
     ok(q.get('gcs') === 'G101', `the hit carries analytics consent only, ads denied (gcs=${q.get('gcs')}, event=${q.get('en')})`);
     ok(await page.eval(() => document.cookie.includes('_ga') && location.hash === ''), 'the _ga cookie is set and the address is clean again');
@@ -53,11 +56,12 @@ async function run(name, width, height, mobile) {
     ok(!(await shown()) && lib.length === 1 && hits.some((h) => new URL(h).searchParams.get('gcs') === 'G101'), `returning visitor: not asked, counted (${hits.length} hits)`);
 
     await open('/#cookies');
-    await click('Απόρριψη'); await sleep(1500);
+    await click('Απόρριψη');
+    await sleep(6000); // events from before the withdrawal, made under consent, leave in one last batch within ~5 s
     hits.length = 0; lib.length = 0;
     ok(await page.eval(() => !document.cookie.includes('_ga')), 'withdrawal deletes the _ga cookies');
     await open('/');
-    ok(!lib.length && !hits.length, 'after the withdrawal nothing is sent');
+    ok(!lib.length && !hits.length, 'after the withdrawal nothing is sent' + [...lib, ...hits].map((u) => { const p = new URL(u).searchParams; return `\n       ${u.split('?')[0]} gcs=${p.get('gcs')} en=${p.get('en')} page=${p.get('dl')}`; }).join(''));
 
     if (shots) {
       await page.eval(() => localStorage.removeItem('smartgarden_analytics_consent'));
