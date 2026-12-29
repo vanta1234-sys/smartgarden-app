@@ -31,7 +31,7 @@ interface Section {
 }
 
 const CONTACT_EMAIL = 'smartgarden68@gmail.com';
-const LAST_UPDATED = { el: '15 Σεπτεμβρίου 2026', en: '15 September 2026' };
+const LAST_UPDATED = { el: '30 Δεκεμβρίου 2026', en: '30 December 2026' };
 
 const PRIVACY: Record<Lang, { title: string; intro: string; sections: Section[] }> = {
   el: {
@@ -82,7 +82,9 @@ const PRIVACY: Record<Lang, { title: string; intro: string; sections: Section[] 
         heading: '6. Cookies, στατιστικά και διαφημίσεις',
         body: [
           'Χρησιμοποιούμε Google Analytics για στατιστικά επισκεψιμότητας και Google AdSense για διαφημίσεις.',
-          'Και τα δύο λειτουργούν με Google Consent Mode. Εντός ΕΟΧ/Ηνωμένου Βασιλείου η αποθήκευση για διαφήμιση και στατιστικά είναι εξ ορισμού απενεργοποιημένη μέχρι να δώσετε συγκατάθεση στο σχετικό banner. Μπορείτε να αλλάξετε ή να ανακαλέσετε την επιλογή σας οποτεδήποτε από το ίδιο banner.',
+          'Το Google Analytics φορτώνει μόνο αν πατήσετε «Αποδοχή» στο μήνυμα για τα cookies στατιστικών. Τότε τοποθετεί cookies (_ga) και στέλνει στην Google στοιχεία όπως ποιες σελίδες ανοίξατε, από πού ήρθατε, τύπο συσκευής και κατά προσέγγιση περιοχή. Αν πατήσετε «Απόρριψη», δεν φορτώνει καθόλου. Νομική βάση: η συγκατάθεσή σας.',
+          'Την απάντησή σας τη θυμάται ο περιηγητής σας για έναν χρόνο (κλειδί smartgarden_analytics_consent). Μπορείτε να την αλλάξετε ή να την ανακαλέσετε οποτεδήποτε από το «Ρυθμίσεις Cookies» στο κάτω μέρος της αρχικής σελίδας (smartgarden.gr/#cookies)· με την ανάκληση σβήνονται και τα cookies του Analytics.',
+          'Για τις διαφημίσεις, η αποθήκευση και η εξατομίκευση είναι εξ ορισμού απενεργοποιημένες (Google Consent Mode) και ενεργοποιούνται μόνο με ξεχωριστή συγκατάθεσή σας στο μήνυμα της Google.',
           'Ανεξάρτητα από cookies, ο περιηγητής σας αποθηκεύει τοπικά την πόλη που επιλέγετε για τον καιρό (κλειδί smartgarden_weather_city). Αυτή η τιμή μένει στη συσκευή σας, δεν φτάνει ποτέ σε εμάς και σβήνει αν καθαρίσετε τα δεδομένα του περιηγητή.',
         ],
       },
@@ -159,7 +161,9 @@ const PRIVACY: Record<Lang, { title: string; intro: string; sections: Section[] 
         heading: '6. Cookies, analytics and advertising',
         body: [
           'We use Google Analytics for traffic statistics and Google AdSense for advertising.',
-          'Both run under Google Consent Mode. Within the EEA and UK, advertising and analytics storage are denied by default until you consent through the banner. You can change or withdraw that choice at any time from the same banner.',
+          'Google Analytics loads only if you press “Αποδοχή” (Accept) in the statistics cookies message. It then sets cookies (_ga) and sends Google information such as the pages you opened, where you came from, device type and approximate region. If you press “Απόρριψη” (Reject) it does not load at all. Legal basis: your consent.',
+          'Your browser remembers the answer for one year (key smartgarden_analytics_consent). You can change or withdraw it at any time from “Ρυθμίσεις Cookies” at the bottom of the home page (smartgarden.gr/#cookies); withdrawing also deletes the Analytics cookies.',
+          'For advertising, storage and personalisation are denied by default (Google Consent Mode) and are enabled only by your separate consent in Google’s own message.',
           'Separately from cookies, your browser stores the weather city you pick locally (key smartgarden_weather_city). That value stays on your device, never reaches us, and is cleared if you clear site data.',
         ],
       },

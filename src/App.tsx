@@ -3014,6 +3014,10 @@ pause
               Πολιτική Απορρήτου
             </a>
 
+            <a href="/#cookies" className="text-slate-400 hover:text-emerald-400 transition-colors py-1.5">
+              Ρυθμίσεις Cookies
+            </a>
+
             <a href="/terms-of-service.html" className="text-slate-400 hover:text-emerald-400 transition-colors py-1.5">
               Όροι Χρήσης
             </a>

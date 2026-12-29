@@ -308,3 +308,16 @@
 .sg-read .sg-read-block a[class]:hover, .sg-read .sg-read-block button[class]:hover { background-color: var(--rule); }
 .sg-read .sg-read-block button[class*="w-full"] { background-color: transparent; }
 .sg-read .sg-read-block > div { background-color: transparent; }
+
+/* Statistics-cookies question (ConsentBanner.tsx). Above the reading view (z-50). Both answers look the same on purpose. */
+.sg-consent { position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); background: #FFFFFF; color: #14231A; border-top: 2px solid #1D5A32; font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif; }
+.sg-consent-title { margin: 0 0 4px; font-size: 1rem; font-weight: 700; }
+.sg-consent-text { margin: 0 0 12px; font-size: 0.9375rem; line-height: 1.45; }
+.sg-consent-text a { color: #1D5A32; text-decoration: underline; text-underline-offset: 3px; }
+.sg-consent-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.sg-consent-btn { min-height: 44px; background: #1D5A32; color: #FFFFFF; }
+.sg-consent-btn:hover { background: #14231A; }
+.sg-consent-btn:focus-visible, .sg-consent-text a:focus-visible { outline: 3px solid #C4622D; outline-offset: 2px; }
+@media (min-width: 640px) {
+  .sg-consent { left: auto; right: 24px; bottom: 24px; width: 400px; padding: 20px; border: 2px solid #1D5A32; }
+}

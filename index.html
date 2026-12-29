@@ -21,15 +21,54 @@
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      // Default consent state (EEA-safe): deny ad/analytics personalization until
-      // a real consent banner grants it. Update this once Funding Choices is wired in.
+      // Default consent state (EEA-safe): everything denied. Analytics is granted by our own
+      // banner (src/components/ConsentBanner.tsx); the ad signals belong to Google's message.
       gtag('consent', 'default', {
         'ad_storage': 'denied',
         'analytics_storage': 'denied',
         'ad_user_data': 'denied',
         'ad_personalization': 'denied'
       });
-      gtag('config', 'G-CJEVW0930F');
+
+      // Google Analytics is not even downloaded before the visitor accepts. The answer is kept
+      // for a year as "granted:<time>" / "denied:<time>", then asked again.
+      window.sgAnalytics = (function () {
+        var ID = 'G-CJEVW0930F', KEY = 'smartgarden_analytics_consent', loaded = false, memory = null;
+        function choice() {
+          var raw = memory;
+          try { raw = localStorage.getItem(KEY) || memory; } catch (e) {}
+          var p = (raw || '').split(':');
+          if ((p[0] !== 'granted' && p[0] !== 'denied') || Date.now() - Number(p[1]) > 365 * 864e5) return null;
+          return p[0];
+        }
+        function start() {
+          if (choice() !== 'granted') return;
+          window['ga-disable-' + ID] = false;
+          gtag('consent', 'update', { 'analytics_storage': 'granted' });
+          if (loaded) return;
+          loaded = true;
+          gtag('config', ID);
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID;
+          document.head.appendChild(s);
+        }
+        function set(v) {
+          memory = v + ':' + Date.now();
+          try { localStorage.setItem(KEY, memory); } catch (e) {}
+          if (v === 'granted') { start(); return; }
+          window['ga-disable-' + ID] = true;
+          gtag('consent', 'update', { 'analytics_storage': 'denied' });
+          document.cookie.split(';').forEach(function (c) {
+            var n = c.split('=')[0].trim();
+            if (n.indexOf('_ga') !== 0) return;
+            ['', '; domain=.' + location.hostname].forEach(function (d) {
+              document.cookie = n + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + d;
+            });
+          });
+        }
+        return { choice: choice, set: set, start: start };
+      })();
 
       function __loadDeferredAdAndAnalyticsScripts() {
         var ads = document.createElement('script');
@@ -38,10 +77,7 @@
         ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6346961910073260';
         document.head.appendChild(ads);
 
-        var gtagLib = document.createElement('script');
-        gtagLib.async = true;
-        gtagLib.src = 'https://www.googletagmanager.com/gtag/js?id=G-CJEVW0930F';
-        document.head.appendChild(gtagLib);
+        window.sgAnalytics.start();
       }
       if (document.readyState === 'complete') {
         __loadDeferredAdAndAnalyticsScripts();
