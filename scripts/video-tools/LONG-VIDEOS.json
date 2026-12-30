@@ -50,23 +50,17 @@
       "date": "2026-12-25",
       "topic": "grapevine winter pruning",
       "id": "KgY8EDun38g"
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "potatoes",
+      "id": "8rB20RJKcW8"
     }
   ],
   "queue": [
     {
-      "slug": "patates-fyteysi-kipos-sakos-pote-pos-ianouarios-martios",
-      "why": "potatoes, planting Jan-Mar"
-    },
-    {
       "slug": "lampa-gia-fyta-led-grow-light-pote-poso-ypsos-ores-ximonas",
       "why": "LED grow lights"
     }
-  ],
-  "inProgress": {
-    "topic": "potatoes",
-    "slug": "patates-fyteysi-kipos-sakos-pote-pos-ianouarios-martios-20261204",
-    "folder": "scripts/video-tools/patata",
-    "started": "2026-12-30",
-    "by": "main chat session"
-  }
+  ]
 }
