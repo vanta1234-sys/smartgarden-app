@@ -53,11 +53,18 @@ function sg_log($dir, $line) {
     @file_put_contents($dir . '/render.log', date('H:i:s') . ' ' . $line . "\n", FILE_APPEND);
 }
 
+/** Runs a command and returns everything it printed as one text ("" when it printed nothing). */
+function sg_sh($cmd) {
+    $lines = array();
+    @exec($cmd, $lines);
+    return implode("\n", $lines);
+}
+
 /** Probe a media file's duration in seconds. */
 function sg_duration($ffprobe, $file) {
     $cmd = escapeshellarg($ffprobe) . ' -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 '
          . escapeshellarg($file) . ' 2>&1';
-    $out = @shell_exec($cmd);
+    $out = sg_sh($cmd);
     $val = is_string($out) ? (float) trim($out) : 0.0;
     return $val > 0 ? $val : 0.0;
 }
@@ -72,7 +79,7 @@ function sg_duration($ffprobe, $file) {
  */
 function sg_audio_decoded_duration($ffmpeg, $file) {
     $cmd = escapeshellarg($ffmpeg) . ' -hide_banner -nostats -i ' . escapeshellarg($file) . ' -f null - 2>&1';
-    $out = @shell_exec($cmd);
+    $out = sg_sh($cmd);
     if (!is_string($out)) return 0.0;
     if (!preg_match_all('/time=(\d+):(\d+):(\d+(?:\.\d+)?)/', $out, $m, PREG_SET_ORDER) || !count($m)) return 0.0;
     $last = $m[count($m) - 1];
@@ -303,7 +310,7 @@ function sg_chunk_plan($scenes, $maxChars) {
 function sg_find_silences($ffmpeg, $wav, $duration) {
     $cmd = escapeshellarg($ffmpeg) . ' -hide_banner -nostats -i ' . escapeshellarg($wav)
          . ' -af silencedetect=n=-42dB:d=0.10 -f null - 2>&1';
-    $out = (string) @shell_exec($cmd);
+    $out = (string) sg_sh($cmd);
     // Read the start and end lines in the order ffmpeg prints them and pair each end with the start just before it. A silence at the very
     // start of the audio is printed with a NEGATIVE start ("silence_start: -0.0023"); matching starts and ends in two separate lists
     // dropped that one start and then paired every later start with the previous silence's end.
@@ -437,7 +444,7 @@ function sg_narrate_chunk($scenes, $idx, $dir, $model, $ffmpeg, $ffprobe, &$dayO
         $cmd = escapeshellarg($ffmpeg) . ' -y -hide_banner -loglevel error -i ' . escapeshellarg($wav)
              . ' -ss ' . sprintf('%.3f', $bounds[$n]) . ' -to ' . sprintf('%.3f', $bounds[$n + 1])
              . ' -c:a pcm_s16le -f wav ' . escapeshellarg($out) . ' 2>&1';
-        @shell_exec($cmd);
+        sg_sh($cmd);
         if (!is_file($out) || filesize($out) < 4000) {
             sg_log($dir, 'chunk at scene ' . $idx[0] . ': cutting scene ' . $i . ' failed');
             @unlink($wav);
@@ -893,7 +900,7 @@ function sg_run_job($dir) {
     $final = $dir . '/video.mp4';
     $cmd = escapeshellarg($ffmpeg) . ' -y -hide_banner -loglevel error -f concat -safe 0 -i '
          . escapeshellarg($listFile) . ' -c copy -movflags +faststart ' . escapeshellarg($final) . ' 2>&1';
-    $res = @shell_exec($cmd);
+    $res = sg_sh($cmd);
 
     if (!file_exists($final) || filesize($final) < 20000) {
         sg_log($dir, 'concat FAILED: ' . trim((string) $res));
@@ -974,7 +981,7 @@ function sg_run_job($dir) {
               . ' -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 128k -ar 44100 -ac 2'
               . ' -shortest -movflags +faststart -threads 1 -filter_complex_threads 1 ' . escapeshellarg($withMusic) . ' 2>&1';
 
-        $mres = trim((string) @shell_exec($mcmd));
+        $mres = trim((string) sg_sh($mcmd));
         $mdur = file_exists($withMusic) ? sg_duration($ffprobe, $withMusic) : 0.0;
         if ($mdur >= $total - 0.5) {
             @unlink($final);
