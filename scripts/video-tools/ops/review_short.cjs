@@ -102,8 +102,11 @@ function gemini(i, model) {
   }
   return '';
 }
+// two neighbouring words written as one sound the same ("όξινο χώμα" heard as "οξινοχώμα", the gardenia Short of 2027-01-02): join them on whichever side has them apart
+const joinLike = (a, b) => { const other = new Set(b), out = []; for (let k = 0; k < a.length; k++) { if (k + 1 < a.length && other.has(a[k] + a[k + 1])) { out.push(a[k] + a[k + 1]); k++; } else out.push(a[k]); } return out; };
 function judge(i, text) {
-  const want = words(scenes[i].voiceover), got = words(text);
+  const script = words(scenes[i].voiceover), heard = words(text);
+  const want = joinLike(script, heard), got = joinLike(heard, script);
   const gotCount = new Map(); got.forEach((w) => gotCount.set(w, (gotCount.get(w) || 0) + 1));
   let hit = 0; want.forEach((w) => { if (gotCount.get(w) > 0) { hit++; gotCount.set(w, gotCount.get(w) - 1); } });
   const recall = want.length ? hit / want.length : 1, extra = got.length ? Math.max(0, got.length - hit) / got.length : 0;
@@ -144,8 +147,13 @@ for (let i = 0; i < scenes.length; i++) {
     rep[i].opinions[m] = { text, ...judge(i, text) };
   }
   rep[i].cleanOpinions = Object.entries(rep[i].opinions).filter(([, o]) => o.clean).map(([k]) => k);
-  rep[i].pass = rep[i].cleanOpinions.length >= 2 && rep[i].cleanOpinions.some((k) => k.startsWith('gemini'));
-  console.log('scene', i, rep[i].pass ? 'PASS' : 'FAIL', rep[i].cleanOpinions.join(', ') || '(no clean opinion)');
+  // Owner's order of 2027-01-02: Shorts must not stay held because a listening service did not answer. When NO Gemini model returned any text for a scene,
+  // local Whisper alone may pass it, on a stricter bar: nearly the whole sentence, and its first and last words.
+  const answered = Object.entries(rep[i].opinions).some(([k, o]) => k.startsWith('gemini') && o.text);
+  const ear = rep[i].opinions.whisper;
+  rep[i].whisperOnly = !answered && !!ear && ear.trigramRecall >= 0.9 && judge(i, ear.text).startsRight && judge(i, ear.text).endsRight;
+  rep[i].pass = (rep[i].cleanOpinions.length >= 2 && rep[i].cleanOpinions.some((k) => k.startsWith('gemini'))) || rep[i].whisperOnly;
+  console.log('scene', i, rep[i].pass ? 'PASS' : 'FAIL', rep[i].whisperOnly ? 'whisper only (no listening service answered)' : rep[i].cleanOpinions.join(', ') || '(no clean opinion)');
   if (!rep[i].pass) Object.entries(rep[i].opinions).forEach(([k, o]) => console.log('     ', k, '=>', (o.text || '').slice(0, 160)));
 }
 
